@@ -12,3 +12,8 @@
 * Yes over Christmas 2021 I decide to create YouTube channel to showcase NiceOS https://www.youtube.com/playlist?list=PL6McYun7ERj4ZfT3DPlDtbWWIUaYXphrh
 
 Now I want to know if only one person will ever use it or not, so please go give it a try and give feedback :)
+
+### How not to do marketing on internet
+* https://news.ycombinator.com/item?id=29796132
+* https://www.reddit.com/r/DistroHopping/comments/s0ks4t/php_programmer_create_linux_distribution_that_use/
+* https://www.reddit.com/r/PHP/comments/scawee/is_this_the_best_php_development_environment/
