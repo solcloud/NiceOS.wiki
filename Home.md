@@ -17,3 +17,6 @@ Now I want to know if only one person will ever use it or not, so please go give
 * https://news.ycombinator.com/item?id=29796132
 * https://www.reddit.com/r/DistroHopping/comments/s0ks4t/php_programmer_create_linux_distribution_that_use/
 * https://www.reddit.com/r/PHP/comments/scawee/is_this_the_best_php_development_environment/
+
+### Decent marketing (besides my english as usual)
+* https://www.reddit.com/r/linux/comments/sob1mf/i_created_linux_distribution_without_package/
