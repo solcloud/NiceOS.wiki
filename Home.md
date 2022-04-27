@@ -20,6 +20,7 @@ Now I want to know if only one person will ever use it or not, so please go give
 
 ### Decent marketing (besides my english as usual)
 * https://www.reddit.com/r/linux/comments/sob1mf/i_created_linux_distribution_without_package/
+* https://www.reddit.com/r/linux/comments/u7t7td/niceos_20_released_with_support_for_cross/
 
 ### In the wild of the Internet
 * https://lunduke.substack.com/p/niceos-a-linux-distribution-that
